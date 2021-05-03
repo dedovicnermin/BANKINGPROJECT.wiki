@@ -7,8 +7,6 @@ A multi-module maven project with micro-services leveraging event-driven program
 
 
 
-
-
 ## Usage
 
 Using this application, one can:
@@ -20,10 +18,12 @@ Using this application, one can:
 
 ## Features
 BANKINGPROJECT will ensure: 
-* A transfer request never gets persisted twice
-* Messages will route to the bank with corresponding routing number
-* State store of all transfer requests are accurate
-* REST application is notified when bank(s) are unable to persist fund transactions
-* Account balances are correctly updated on each transfer
+* A transfer request never gets persisted twice.
+* Messages will route to the bank with corresponding routing number.
+* State store of all transfer requests are accurate.
+* REST application is notified when bank(s) are unable to persist fund transactions.
+* REST application produces the initial `TransferMessage` at most once.
+* Account balances are correctly updated on each transfer.
+
 
 
