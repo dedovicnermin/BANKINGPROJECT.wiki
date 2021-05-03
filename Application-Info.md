@@ -5,9 +5,13 @@
 * Leverages Spring Boot & Kafka API.
 * Starting point for all functionality.
 * Handles interaction with clients/users.
-* Communicates with Transformer-Streams on balance and transfer requests.
-* Communicates with Router-Streams on transfer status requests.
 * Listens for and consumes error messages sent by down-streams applications. 
+* Communicates with:
+    * Transformer-Streams
+        * on balance and transfer requests.
+    * Router-Streams
+        * on transfer status requests.
+
 
 
 ## Transformer-Streams Application
