@@ -1,7 +1,7 @@
 # BANKING PROJECT 
 
 ## Description
-A multi-module maven project with micro-services leveraging event-driven programming. Main goal of the application is to resemble a real-time banking/payment application. Notable applications that reflect the goal of the project include _Zelle_ or _Venmo_, in which payments are correctly routed and updated into valid accounts. This project relies heavily on leveraging **Spring Boot, Spring Cloud, Kafka API, and Kafka Streams API** to achieve event-driven functionality. 
+A multi-module maven project with micro-services leveraging event-driven programming. Main goal of the application is to resemble a real-time banking/payment application. Notable applications that reflect the goal of the project include _Zelle_ or _Venmo_, in which payments are correctly routed and updated into valid accounts. This project relies on leveraging **Spring Boot, Spring Cloud, Kafka API, and Kafka Streams API** to achieve event-driven functionality. 
 
 
 
