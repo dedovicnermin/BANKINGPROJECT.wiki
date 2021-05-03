@@ -9,7 +9,6 @@
 5. open and use preferred API development tool
     * I used Postman
 6. fire away get/post requests to rest application endpoints
-    * endpoints listed below
 
 
 
@@ -28,7 +27,7 @@ Endpoint `http://localhost:8080`     | HTTP Request | Functionality | Request Bo
 ```json 
 {
     "accountNumber": 1,
-    "routingNumber": 1,
+    "routingNumber": 111,
     "balance": "0.00",
     "errors": false
 }
