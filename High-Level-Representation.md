@@ -11,4 +11,4 @@
 # Two Bank Transfer Request
 
 ![image](https://user-images.githubusercontent.com/62862650/116915603-d7ceae00-ac11-11eb-8416-d9cda0b9fd23.png)
-> Router acknowledges two different routing numbers and checks if it can proceed processing. Routing numbers - **111** & **222** are the only valid routing numbers at this moment. Router will then request the debtor's bank to validate the account before continuing with creditor account validation. On successful validation, Router will 'upsert' the state to _PERSISTED_ and fan out the original `TransferMessage` both banks to be persisted.
+> Router acknowledges two different routing numbers and checks if it can proceed processing. Routing numbers - **111** & **222** are the only valid routing numbers at this moment. Router will then request the debtor's bank to validate the account before continuing with creditor account validation. On successful validation, Router will 'upsert' the state to _PERSISTED_ and fan out the original `TransferMessage` to both banks. Transaction is then persisted and balances are updated.
