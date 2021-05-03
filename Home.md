@@ -24,6 +24,7 @@ BANKINGPROJECT will ensure:
 * REST application is notified when bank(s) are unable to persist fund transactions.
 * REST application produces the initial `TransferMessage` at most once.
 * Account balances are correctly updated on each transfer.
+* One will not have to start each application one by one. Instead, use the `docker-compose.yml` file provided.
 
 
 
